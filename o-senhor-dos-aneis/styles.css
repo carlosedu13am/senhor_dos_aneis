@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+            .titulo_secundario{
+                background-color: orange;
+                color: white;
+            }
+
+            #titulo_principal{
+                background-color: green;
+                color: white;
+            }
+
+            .rodape{
+                text-align: center;
+            }
+
+            body{
+                background-color: rgb(0, 0, 0); /*Cor de fundo*/
+                color: rgb(255, 255, 255); /*Cor da fonte*/
+                font-family: "Roboto", sans-serif; /*Fonte do texto*/
+                font-size: 16px;
+
+            }
+            #layout{ 
+                font-size: 1em; /*Herda o tamanho do pai dele (body)com o multiplicador*/ 
+                display: flex;
+                flex-direction: column;
+                font-style: normal; /*Estilo da fonte: ialic - normal - oblique*/
+                line-height: 30px; /*Espaçamento de linhas*/
+                font-weight: 400; /*Negrito em css 100 a 900 bold e bolder*/
+                text-transform: none; /*Capitalização do texto: uppercase - lowercase - captalize*/
+                text-decoration: none; /*Formas de sublinhar texto: underline ou overline double - dashed - dotted - wavy - none*/
+                word-spacing: 5px; /*Espaçamento entre palavras*/
+                letter-spacing: none; /*Espaçamento entre letras*/
+                text-indent: 20px;/*Espaçamento de paragrafo primeira linha*/
+                text-align: justify; /*Alinhamento do texto: left - right - justify e center*/
+
+                border-style: dashed; /*Estilo da borda: solid, dashed, dotted, double, groove, ridge, inset, outset*/
+                border-width: 5px; /*Espessura da borda*/
+                border-color: rgb(52, 235, 164);
+                border: dashed 5px rgb(52, 235, 164);/*Definir estilo, espessura e cor da borda numa mesma linha*/
+                border-top: dotted 10px purple;
+                border-left: dotted 20px red;
+                border-bottom: solid 15px #fff000;
+                /*border-right:estilizar lado direito da borda*/
+                border-radius: 50px; /*arrendondar cantos da borda*/
+
+                margin: 20px;/*margem do lado de fora da borda*/
+                margin-left: 20px;/*margem a esquerda fora da borda*/
+                margin-right: 20px;/*margem a direita fora da borda*/
+                margin-bottom: 20px;/*margem de baixo fora da borda*/
+                margin-top: auto;/*margem de cima fora da borda*/
+                padding: 20px;/*margem dentro da borda*/
+                padding-left: 20px;
+                padding-right: 20px;
+                padding-top: 20px;
+                padding-bottom: 20px;
+            }
+
+            nav a{
+                text-decoration: none;
+                color: white;
+            }
+
+            nav a:hover{
+                color: black;
+                opacity: 0.7;
+            }
+
+            .transicao{
+                background-color: white;
+                border: solid 3px red;
+                color: black;
+                height: 300px;
+                width: 300px;
+                transition-duration: 3s;
+                transition-property: all;
+                transition-delay: 0.5s;
+                transition-timing-function: ease-in;
+            }
+
+            .transicao:hover{
+                background-color: pink;
+                width: 600px;
+                color: blue;
+            }
+
+            #email:focus{
+                background-color: green;
+                color: white;
+            }
+
+
+            nav a{
+                text-decoration: none;
+                color: white;
+            }
+
+            nav a:hover {
+                color: rgb(163, 37, 37);
+                opacity: 0.7;
+            }
+
+            .trancisao{
+                background-color: white;
+                border: solid 3px red;
+                color: black;
+                width: 300px;
+                height: 300px;
+                transition-duration: 3s; /*efine o tempo de transição*/
+                transition-property: all; /*Define quais propriedades css irão entrar na transição (nome das propriedades / all)*/
+                transition-delay: 3s; /*Deleay para iniciar a transição*/ 
+                transition-timing-function: ease-in; /*ease-in, ease-out, linear, ease-in-out, ease*/
+            }
+
+            .transicao:hover{
+                background-color: pink;
+                width: 600px;
+                color: blue;
+            }
+
+            #email:focus{
+                background-color: green;
+                color: white;
+            }
+
+            .teste_display{
+                background-color: #fff000;
+                display: inline;
+                width: 200px;
+            }
+
+            #teste_estilo_lista_ul{
+                list-style-type: none; /*disc, circle, none defini o estilo do marcador da lista não ordenada*/
+            }
+
+             #teste_estilo_lista_ol{
+                list-style-type: lower-alpha; /*decimal, lower-roman, upper-roman, lower-greek, lower-alpha, upper-alfha - define o estilo de marcadores da lista ordenada*/
+                list-style-image: url(image/seta_direita_vermelha.png);
+            }
+
+            li{
+                border: solid 3px orange;
+                list-style-position: outside; /*ele serve para dizer ao navegador se o marcador da lista faz parte ou não do texto da lista; aside e outside */
+            }
+                #impacto{
+                    background-image: url(image/senhordosaneis_fundo.jpg);
+                    background-repeat: repeat; /*no-repeat, repeat, repeat y, repeat x, configura a forma como a imagem ira repetir ao fundo do elemento html*/
+                    background-position: center; /*left, right, top, bottom, center e pode dois ao mesmo tempo*/
+                    width: 2000px;
+                    height: 1500px;
+                    background-size: cover; /*serve para definir como a imagem sera exibida ao fundo do elemento html, contain, cover, px, auto*/
+                    background-attachment: fixed; /*define como a imagem vai lidar com o scroll ao fundo do elemento html -scroll e fixed*/
+                    text-shadow: 13px 3px 2px red;/*define a sombra do texto */
+            }
+            #impacto{
+                /*background: url('imagem/senhordosaneis_fundo.jpg); no-repeat; resume a imagem de fundo*/
+                background-image: url(image/senhordosaneis_fundo.jpg); /*Carrega imagem ao fundo do elemento html*/
+                /*background-repeat: no-repeat; /* no-repeat / repeat / repeat-y / repeat-x /Configura a forma como a imagem ira repetir ao fundo do elemento html*/ 
+                /*background-position: center; /*left, right, top, bottom, center e podedois ao mesmo temp
+                width: 2000px;
+                height: 1500px;*/
+
+                background-size: cover; /*Serve para definir COMO a Imagem sera exibida ao fundo do elemento html -  contain - cover - px - % auto*/
+                background-attachment: fixed; /*Define como a imagem vai lidar com scroll ao fundo do elento html - scroll e fixed*/
+                text-shadow: 3px 2px 3px red; /*Define a sombra do texto*/
+                position: relative;
+
+            h1{
+                animation-name: multicolor;
+                animation-duration: 5s;
+                animation-delay: 2s;
+                animation-fill-mode: forwards;
+                animation-iteration-count: 3;
+            }
+
+            @keyframes multicolor {
+                from{color: red;}
+                to{color: blue;}
+                0%{}
+                25%{}
+             }
+
+             .animaçao img{
+                display: block;
+                animation: foguete;
+                animation-duration: 5s;
+                animation-iteration-count: infinite;
+             }
+
+             @keyframes foguete{
+                0%{margin-left: 0%;}
+                25%{margin-left: 80%; transform: rotate(0deg);}
+                50%{margin-left: 80%; transform: rotate(-120deg);}
+                75%{margin-left: 0%; transform: rotate(-120deg);}
+                100%{margin-left: 0%; transform: rotate(0deg);}
+             }
+            .noticia{
+                border: solid 3px white;
+                width: 200px;
+                position: relative;/*define o posicionamento atras ou na frente dos elementos html, fixed, relative, absolute*/
+                height: 100px;
+                overflow: visible;
+                box-shadow: 3px 3px 3px 3px orange;
+            }
+
+            h1{
+                animation-name: multicolor;
+                animation-duration: 3s;
+                animation-delay: 2s;
+                animation-fill-mode: forwards;
+                animation-iteration-count: infinite;/*Quantidade de animações vezes/infinite*/
+            }
+
+            .animacao img{
+                display: block;
+                animation: foguete;
+                animation-duration: 4s;
+            }
+
+            @keyframes foguete{                                                         
+                0%{margin-left: 0%}
+                25%{margin-left: 80%; transform: rotate;(0deg)} 
+                50%{margin-left: 80%; transform: rotate;(-120deg)}
+                75%{margin-left: 0%; transform: rotate;(-120deg)}
+                100%{margin-left: 0%; transform: rotate;(0deg)}
+            }
+
+            
+
+            .um{
+                background-color: blue;
+                top: 0px;
+                left: 50px;
+            }
+
+            .dois{
+                background-color: red;
+                top: 10px;
+                left: 150px;
+            }
+
+            .tres{
+                background-color: #fff000;
+                top: 200px;
+                left: 250px;
+            }
+
+            .noticia{
+                border: solid 3px white;
+                width: 200px;
+                position: fixed; /*Define o posicionamento atras ou na frente dos elementos html; fixed, relative, absolute e static */
+                height: 100px;
+                overflow: visible; /*Configura o comportamento de quando por exemplo um texto passa das bordas de um elemnto html (da um overflow) visible/hidden/scroll/auto*/
+                box-shadow: 3px 3px 3px 3px blue; /*Define a sombra de um elemento*/
+            }
+
+            .um{
+                background-color: blue;
+                top: 0px;
+                left: 50px;
+                z-index: 3; /*Define a ordem que o elemento vai ficar uns atras dos outros*/
+            }
+
+            .dois{
+                background-color: blue;
+                top: 100px;
+                left: 150px;
+            }
+
+            .tres{
+                background-color: blue;
+                top: 200px;
+                left: 250px;
+            }
